@@ -1,0 +1,110 @@
+<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Combine rooms, allow for offcuts and see what the whole order will cost."><meta name="robots" content="index,follow"><title>Flooring box calculator | Plank Plan</title><style>:root{--ink:#183664;--pop:#b8d9ff;--tint:#eaf2fc}*{box-sizing:border-box}body{margin:0;background:#f6f7f6;color:#1c292a;font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}header{background:white;border-bottom:1px solid #dde3e0}main,header>div{max-width:1150px;margin:auto;padding:0 32px}header>div,nav,.row,button,.brand,.units{display:flex;align-items:center;gap:10px}header>div,.row{justify-content:space-between}header>div{height:76px}.brand{font-size:1.36rem;font-weight:750;letter-spacing:-.9px;color:var(--ink)}.brand svg{background:var(--ink);border-radius:11px;padding:6px;width:39px;height:39px;color:var(--pop)}button{font:inherit;font-weight:600;background:transparent;border:0;cursor:pointer;color:var(--ink);padding:9px 12px;border-radius:9px;gap:7px;font-size:.89rem;justify-content:center}button:hover{background:#00000009}button:focus-visible,summary:focus-visible{outline:3px solid #6896bf;outline-offset:3px}button svg,h2 svg{width:19px;height:19px;flex-shrink:0}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.1rem,4vw,3.12rem);line-height:1.07;letter-spacing:-.052em}h2{font-size:1.16rem;letter-spacing:-.03em;display:flex;align-items:center;gap:9px;color:var(--ink)}h2 svg{width:22px;height:22px}h3{font-size:1.01rem;font-weight:650}.sub,small,footer{color:#586864}.intro{margin:38px 0 28px}.intro p{margin-top:11px;font-size:1.075rem}.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:24px;align-items:start}.card{border-radius:20px;background:white;border:1px solid #dae1df;overflow:hidden;box-shadow:0 3px 8px #1c302906}.settings{padding:24px 28px 26px}.settings>.row{margin-bottom:19px}.settings .row button{margin-right:-9px;color:#526561}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;align-items:end}.three{grid-template-columns:repeat(3,1fr);gap:12px}.wide{grid-column:1/-1}label{display:block;min-width:0;color:#374746;font-size:.9rem;font-weight:550}.units{gap:6px;font-size:.95rem;border:1px solid #cad4d1;border-radius:10px;margin-top:6px;padding:0 12px;background:#fcfdfd;color:#586864;height:47px;font-weight:400}.units:focus-within{box-shadow:0 0 0 3px var(--tint);border-color:var(--ink)}input{min-width:0;width:100%;border:0;appearance:textfield;background:none;padding:0;font:inherit;font-weight:550;font-size:1.06rem;outline:none;color:#172529}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{appearance:none}.units:has(:invalid){border-color:#be4826;background:#fff4ef}hr{border:0;border-top:1px solid #e2e7e5;margin:23px 0}.caption{font-size:.88rem;margin:16px 0 0;color:#5a6a67}h3+.fields{margin-top:14px}.result{position:relative;background:var(--ink);color:white;padding:24px 27px 0}.result small{color:#fff;font-size:1rem;font-weight:550}.hero{display:flex;gap:10px;align-items:baseline;font-size:clamp(2.4rem,4.4vw,3.5rem);font-weight:680;letter-spacing:-2.3px;line-height:1.24;flex-wrap:wrap;overflow-wrap:anywhere}.hero span{font-size:1.25rem;letter-spacing:-.4px;color:var(--pop)}.accent{color:var(--pop);font-size:1rem;margin-top:3px}.drawing{display:block;width:100%;height:186px;margin:2px auto 0}.report{padding:21px 26px 24px}.line{padding:12px 0;border-bottom:1px solid #e8ecea;gap:8px;font-size:.97rem}.line:last-child{border:0}.line b{white-space:nowrap;color:var(--ink)}.line small{display:block;font-size:.82rem}.line.best{margin:5px -10px 0;padding:11px 10px;border:0;background:var(--tint);border-radius:10px;color:var(--ink)}.line.best span:first-child{font-weight:650}.report h3{margin-bottom:5px}.footbtn{padding:13px;width:100%;background:var(--ink);color:white;margin-top:18px;font-size:.99rem;border-radius:11px}.footbtn:hover{background:var(--ink);filter:brightness(1.18)}details{margin:24px 0 12px;padding:20px 25px;border:1px solid #dce2df;background:white;border-radius:14px}summary{cursor:pointer;color:var(--ink);font-weight:650}details p,dialog p{margin-top:12px;line-height:1.65;font-size:1rem}.info{line-height:1.6;color:#465653}footer{font-size:.86rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 0 30px}dialog{width:min(500px,92%);padding:26px;border-radius:18px;border:0;color:inherit}dialog::backdrop{background:#0e232970}.room{padding-bottom:13px}.room .row{height:35px}.room h3{font-size:.95rem}.add{border:1px dashed #a9b7b3;width:100%;font-size:.97rem;background:var(--tint)}.error{padding:40px 26px;background:#fff8ed;color:#894012}.moneybar{display:flex;height:23px;overflow:hidden;border-radius:6px;margin:24px 0 12px}.key{display:flex;align-items:center;gap:7px;font-size:.88rem}.key i{width:10px;height:10px;border-radius:3px}.keys{display:flex;gap:15px;flex-wrap:wrap;padding-bottom:25px}.note{background:var(--tint);color:var(--ink);padding:12px 14px;border-radius:10px;margin-top:15px;font-size:.92rem}.neg{color:#ffccb7}button[hidden]{display:none}@media(max-width:840px){main,header>div{padding:0 18px}.grid{grid-template-columns:minmax(0,1fr);gap:16px}main{max-width:620px}header>div{height:64px;max-width:620px}.intro{margin:27px 0 20px}.settings,.report{padding:17px 19px 22px}.result{padding:20px 19px 0}.fields{gap:14px 12px}.three{gap:9px}.three .units{padding:0 8px;gap:3px}.intro p{font-size:1rem}.brand{font-size:1.21rem}.brand svg{width:34px;height:34px}.drawing{height:auto;max-height:200px}.line{font-size:.92rem}}@media(max-width:420px){main,header>div{padding:0 12px}.settings,.report{padding:16px}.units{padding:0 9px}.three label{font-size:.86rem}.three .units{font-size:.84rem}.units input{font-size:1rem}.line b{white-space:normal;overflow-wrap:anywhere;text-align:right}.brand{gap:7px}header button{padding:8px 2px}.keys{gap:10px}.hero{font-size:2.2rem}}#logo{display:flex}</style></head><body><header><div><div class="brand"><span id="logo"></span>Plank Plan</div><button id="help"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 17v-6m0-2V7"/></svg>How it works</button></div></header><main><div class="intro"><h1>Flooring box calculator</h1><p class="sub">Combine rooms, allow for offcuts and see what the whole order will cost.</p></div><div class="grid"><section class="card settings" id="inputs" aria-label="Inputs"></section><section class="card" id="output" aria-label="Estimate" aria-live="polite"></section></div><details><summary>How we count boxes</summary><div class="info"><p>We add all rectangular floor areas before applying your waste allowance. The total is divided by coverage per box and rounded up once. Additional unopened boxes are added afterward.</p><p>A 12 × 10 ft room at 10% waste needs 132 sq ft. With 20 sq ft per box, the order is 7 boxes before any spares.</p><p>This is a material estimate for a single product. The room sketch is schematic. The waste allowance is your input. Taxes, delivery, installation and trim are excluded.</p></div></details><footer><span>Plank Plan · USD</span><span>Calculations run in your browser.</span></footer></main><dialog id="dialog"><h2>How we count boxes</h2><p>We add all rectangular floor areas before applying your waste allowance. The total is divided by coverage per box and rounded up once. Additional unopened boxes are added afterward.</p><p>A 12 × 10 ft room at 10% waste needs 132 sq ft. With 20 sq ft per box, the order is 7 boxes before any spares.</p><p>This is a material estimate for a single product. The room sketch is schematic. The waste allowance is your input. Taxes, delivery, installation and trim are excluded.</p><button class="footbtn" id="done">Close</button></dialog><script>const K=1,C=["Plank Plan","Flooring box calculator","Combine rooms, allow for offcuts and see what the whole order will cost.","#183664","#b8d9ff","#eaf2fc","Room dimensions","Flooring details","Use the same flooring throughout. Split an L-shaped room into two non-overlapping rectangles.","How we count boxes","We add all rectangular floor areas before applying your waste allowance. The total is divided by coverage per box and rounded up once. Additional unopened boxes are added afterward.","A 12 × 10 ft room at 10% waste needs 132 sq ft. With 20 sq ft per box, the order is 7 boxes before any spares.","This is a material estimate for a single product. The room sketch is schematic. The waste allowance is your input. Taxes, delivery, installation and trim are excluded."];
+function calc(k,d){
+const ceil=(a,b)=>Math.floor((a+b-1)/b);
+if(k===0){
+const volume=d.length*d.width*d.depth,unit=324000000,bag=d.bag*120000,b=ceil(volume,unit);
+if(b>5000)throw Error("Use a project size of 5,000 cubic yards or less.");
+function option(y){let bags=ceil(Math.max(0,volume-y*unit),bag);return {y,bags,cost:y*d.bulkPrice+bags*d.bagPrice+(y?d.delivery:0)}}
+let prices=[option(0),option(b)],mix=null;
+for(let y=1;y<b;y++){let m=option(y);if(!mix||m.cost<mix.cost)mix=m}
+if(mix)prices.push(mix);
+const best=Math.min(...prices.map(p=>p.cost));
+return {cu:volume/12000000,yd:volume/unit,prices,best,chosen:prices.find(p=>p.cost===best)};
+}
+if(k===1){
+let area=0;for(let i=0;i<d.count;i++)area+=d['x'+i]*d['y'+i];
+const needed=area*(10000+d.waste),perbox=d.cover*1000000;
+const base=ceil(needed,perbox),boxes=base+d.reserve/100;
+return {area:area/10000,needed:needed/1e8,boxes,base,extra:(boxes*d.cover*100-area)/10000,cost:boxes*d.boxPrice,ordered:boxes*d.cover/100};
+}
+if(d.fee+d.goal>=10000)throw Error("Your fee and target margin must total less than 100%.");
+const costs=d.product+d.ship+d.flat;
+if(costs<=0)throw Error("Enter a product cost, shipping cost or fixed fee above zero.");
+const factor=10000-d.fee-d.goal;
+let raw=ceil(costs*10000,factor);
+let list=ceil(raw*10000,10000-d.discount);
+raw=Math.round(list*(10000-d.discount)/10000);
+while((raw-costs-Math.round(raw*d.fee/10000))*10000<d.goal*raw){
+ raw++;list=ceil(raw*10000-5000,10000-d.discount);
+}
+const paid=Math.round(d.price*(10000-d.discount)/10000),fees=Math.round(paid*d.fee/10000),profit=paid-costs-fees;
+return {costs,list,raw,paid,fees,profit,margin:paid?100*profit/paid:null,minimum:ceil(ceil(costs*10000,10000-d.fee)*10000,10000-d.discount)};
+}
+const $=x=>document.getElementById(x), money=c=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(c/100),num=x=>x.toLocaleString('en-US',{maximumFractionDigits:2});
+const icon=path=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+path+'"/></svg>';
+const logos=['M3 8l9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5','M3 4h18v16H3zM3 9h18M3 15h18M10 4v5M15 9v6M8 15v5','M4 19v-6M10 19V9M16 19v-4M3 9l7-6 6 5 5-5M16 3h5v5'];
+const save=icon('M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5'),reset=icon('M4 4v6h6M4 10a8 8 0 1 1 1 7');
+let rooms=[[12,15],[10,11]],report='';
+function field(id,label,v,unit='',min=0,max=100000){let sign=unit==='$';return '<label>'+label+'<span class="units">'+(sign?'$':'')+'<input id="'+id+'" required type="number" inputmode="decimal" step="'+(id==='reserve'?'1':'0.01')+'" min="'+min+'" max="'+max+'" value="'+v+'">'+(sign?'':unit)+'</span></label>'}
+function fields(content,mode=''){return '<div class="fields '+mode+'">'+content+'</div>'}
+const price=(id,l,v,min=0)=>field(id,l,v,'$',min),pct=(id,l,v,max=99.99)=>field(id,l,v,'%',0,max);
+function roomHTML(x,y,i){return '<div class="room"><div class="row"><h3>Room '+(i+1)+'</h3>'+(rooms.length>1?'<button type="button" aria-label="Remove room '+(i+1)+'" data-remove="'+i+'">Remove</button>':'')+'</div>'+fields(field('x'+i,'Length',x,'ft',.01,1000)+field('y'+i,'Width',y,'ft',.01,1000))+'</div>'}
+function refreshRooms(){ $('spaces').innerHTML=rooms.map((r,i)=>roomHTML(...r,i)).join('');$('add').hidden=rooms.length>=10; }
+function init(){
+rooms=[[12,15],[10,11]];
+let top=[fields(field('length','Length',18,'ft',.01,2000)+field('width','Width',12,'ft',.01,2000)+field('depth','Depth',4,'in',.01,120),'three'),'<div id="spaces"></div><button type="button" id="add" class="add">+ Add room</button>',fields(price('product','Product cost',18)+price('ship','Shipping & packing',5.5)+price('flat','Fixed fee',.30)+pct('fee','Percentage fee',12))][K];
+let bottom=[fields(field('bag','Volume per bag',2,'ft³',.01,500)+price('bagPrice','Cost per bag',4.75,.01)+price('bulkPrice','Cost per cubic yard',39,.01)+price('delivery','Bulk delivery',45)),fields(field('cover','Coverage per box',23.5,'ft²',.01,10000)+price('boxPrice','Price per box',59.99,.01)+pct('waste','Waste allowance',10,100)+field('reserve','Spare boxes',0,'',0,100)),fields(price('price','Current list price',44,.01)+pct('discount','Discount',10)+pct('goal','Target margin',30))][K];
+$('inputs').innerHTML='<div class="row"><h2>'+icon(logos[K])+C[6]+'</h2><button type="button" id="reset">'+reset+'Reset</button></div>'+top+'<hr><h3>'+C[7]+'</h3>'+bottom+'<p class="caption">'+C[8]+'</p>';
+if(K===1)refreshRooms();update()
+}
+const svg=(defs,body)=>'<svg class="drawing" viewBox="0 0 450 186" aria-hidden="true"><defs><pattern id="dots" patternUnits="userSpaceOnUse" width="15" height="15"><circle fill="#fff" fill-opacity=".2" cx="1" cy="1" r=".85"/></pattern>'+defs+'</defs><rect x="0" y="2" width="450" height="175" fill="url(#dots)"/>'+body+'</svg>';
+function yard(d){
+let depth=Math.min(45,15+d.depth/25),L=d.length/100,W=d.width/100,b=Math.max(70,Math.min(202,154*Math.sqrt(L/W))),a=298-b,ox=223+(b-a)/2;
+let f=(x,y)=>[ox+a*x-b*y,14+.32*(a*x+b*y)],pt=(x,y,h=0)=>[f(x,y)[0],f(x,y)[1]+h].join(','),poly=(p,c)=>'<polygon points="'+p.join(' ')+'" fill="'+c+'" stroke="#172f28" stroke-width="1.3" stroke-linejoin="round"/>';
+let body=poly([pt(0,1),pt(1,1),pt(1,1,depth),pt(0,1,depth)],'#b38760')+poly([pt(1,0),pt(1,1),pt(1,1,depth),pt(1,0,depth)],'#80563d')+poly([pt(0,0),pt(1,0),pt(1,1),pt(0,1)],'#edcc98');
+let seed=122;function rand(){seed=seed*16807%2147483647;return seed/2147483647}
+for(let i=0;i<320;i++){let [x,y]=f(.04+.92*rand(),.04+.92*rand()),r=1+rand()*3;body+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="'+(r*.52)+'" fill="'+['#845f38','#ffedc5','#cb9662','#ba7640'][i%4]+'" />'}
+function tick(x,y,u,v,label,rot){return '<path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="#bfdfce" stroke-width="1.1"/><circle cx="'+x+'" cy="'+y+'" r="2" fill="white"/><circle cx="'+u+'" cy="'+v+'" r="2" fill="white"/><text transform="translate('+((x+u)/2)+' '+((y+v)/2+14)+') rotate('+rot+')" font-size="14" font-weight="600" text-anchor="middle" fill="white">'+label+'</text>'}
+let [m,n]=f(1,1),[x,y]=f(0,1),[j,l]=f(1,0);
+return svg('',body+tick(x-3,y+depth+5,m-3,n+depth+5,num(W)+' ft',17.74)+tick(m+3,n+depth+5,j+3,l+depth+5,num(L)+' ft',-17.74)+'<path stroke="white" d="M380 '+l+'h7m-3 0v'+depth+'m-4 0h7"/><text x="392" y="'+(l+depth/2+5)+'" fill="white" font-size="14">'+num(d.depth/100)+' in</text>')}
+function floor(d){
+let n=d.count,cols=Math.min(n,n>6?5:3),rows=Math.ceil(n/cols),sw=434/cols,sh=168/rows,body='';
+for(let i=0;i<n;i++){let l=d['x'+i],w=d['y'+i],r=Math.min(2.2,Math.max(.45,l/w)),width=Math.min(sw-18,(sh-29)*r),height=width/r,x=8+sw*(i%cols)+(sw-width)/2,y=5+sh*Math.floor(i/cols)+(sh-height-21)/2;
+body+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" stroke="#fff6df" stroke-width="2" rx="2" fill="url(#oak)"/><text x="'+(x+width/2)+'" y="'+(y+height+18)+'" text-anchor="middle" font-size="14" fill="white">Room '+(i+1)+'</text>'}
+return svg('<pattern id="oak" width="79" height="26" patternUnits="userSpaceOnUse"><rect width="79" height="26" fill="#af794e"/><path d="M0 0h54v12H0zM26 13h53v12H26z" fill="#eec28b"/><path d="M55 0h24v12H55zM0 13h25v12H0z" fill="#ffdda8"/><path stroke="#cd9666" stroke-width=".7" d="M4 3h27m4 4h14m11-3h18M1 16h14m-5 5h11m9 0h37m-14-5h21"/></pattern>',body)}
+
+const row=(key,value,hint='',best=false)=>'<div class="line row'+(best?' best':'')+'"><span>'+key+(hint?'<small>'+hint+'</small>':'')+'</span><b>'+value+'</b></div>';
+function update(){
+let d={count:rooms.length};report='';
+try{
+ for(let e of $('inputs').querySelectorAll('input')){
+ if(!e.validity.valid||!Number.isFinite(e.valueAsNumber))throw Error('Check '+e.parentElement.parentElement.firstChild.textContent.toLowerCase()+'. Enter a value from '+e.min+' to '+e.max+(e.step==='1'?' in whole numbers.':' with up to two decimal places.'));
+ d[e.id]=Math.round(e.valueAsNumber*100);
+ }
+ const t=calc(K,d);
+ let label,big,detail,chart,heading,table,note;
+ if(K===0){
+ const qty=p=>[p.y?p.y+' yd³ bulk':'',p.bags?num(p.bags)+(p.bags===1?' bag':' bags'):''].filter(Boolean).join(' + '),names=['Bags only','Bulk delivery','Bulk + bags'];
+ label='Lowest material & delivery cost';big=money(t.best);detail=qty(t.chosen);chart=yard(d);heading='Compare orders';
+ table=t.prices.map((p,i)=>row(names[i],money(p.cost),qty(p),p.cost===t.best)).join('');
+ note='Required volume: '+Number(t.cu.toPrecision(6)).toLocaleString('en-US',{maximumSignificantDigits:6})+' ft³ ('+Number(t.yd.toPrecision(5)).toLocaleString('en-US',{maximumSignificantDigits:5})+' yd³). '+(t.prices.length===2?'One bulk yard covers this project.':'Bulk orders include one delivery charge.');
+ }else if(K===1){
+ label='Estimated flooring cost';big=money(t.cost);detail=num(t.boxes)+(t.boxes===1?' box':' boxes')+' · '+num(t.ordered)+' sq ft ordered';chart=floor(d);heading='Order breakdown';
+ const sqft=a=>(a>0&&a<.01?'&lt;0.01':num(a))+' sq ft';
+ table=row('Floor area',sqft(t.area),d.count+' room'+(d.count>1?'s':''))+row('Area with waste',sqft(t.needed),num(d.waste/100)+'% allowance')+row('Boxes required',num(t.base),'Before spares')+row('Extra coverage',sqft(t.extra),'Includes waste and any spare boxes');
+ note=num(t.boxes)+' × '+money(d.boxPrice)+' per box = '+money(t.cost)+'. Boxes are rounded up once for the entire order.';
+ }else{
+ label='List price for '+num(d.goal/100)+'% margin';big=money(t.list);detail=money(t.raw)+' target after discount';
+ const values=t.profit<0?[['Paid',t.paid,'#bea0f0'],['Loss',-t.profit,'#ffa8a2']]:[['Costs',t.costs,'#bea0f0'],['Fee',t.fees,'#ffcb8c'],[t.profit<0?'Loss':'Profit',Math.abs(t.profit),t.profit<0?'#ffa8a2':'#a3edbc']],total=values.reduce((sum,v)=>sum+v[1],0);
+ chart='<div class="moneybar">'+values.map(v=>'<div style="width:'+100*v[1]/Math.max(total,1)+'%;background:'+v[2]+'"></div>').join('')+'</div><div class="keys">'+values.map(v=>'<span class="key"><i style="background:'+v[2]+'"></i>'+v[0]+' '+money(v[1])+'</span>').join('')+'</div>';
+ heading='At your current list price of '+money(d.price);table=row('Selling price',money(t.paid),num(d.discount/100)+'% discount')+row('Total costs and fees',money(t.costs+t.fees),'Includes '+money(t.fees)+' in percentage fees')+row('Profit per sale',money(t.profit),'After fixed and percentage fees')+row('Current margin',t.margin===null?'Undefined':num(t.margin)+'%')+row('Break-even list price',money(t.minimum));
+ note=t.paid===0?'The discounted selling price rounds to zero.':t.profit*10000>=d.goal*t.paid?'Your current price meets the target margin.':'Increase the list price by '+money(Math.max(0,t.list-d.price))+' to reach the target at this discount.';
+ }
+ $('output').innerHTML='<div class="result"><small>'+label+'</small><div class="hero">'+big+'</div><div class="accent">'+detail+'</div>'+chart+'</div><div class="report"><h3>'+heading+'</h3>'+table+'<div class="note">'+note+'</div><button class="footbtn" id="save">'+save+'Save estimate</button></div>';
+ $('save').onclick=download;
+ }catch(e){$('output').innerHTML='<div class="error" role="alert">'+e.message+'</div>'}
+}
+function download(){
+let r=[C[0],C[1],new Date().toLocaleDateString('en-US'),''];let n=0;
+for(let e of $('inputs').querySelectorAll('input')){let s=e.parentElement,u=s.lastChild.textContent;
+if(K===1&&e.id.startsWith('x'))r.push('Room '+(++n));
+r.push(s.parentElement.firstChild.textContent+' = '+(s.firstChild.textContent==='$'?'$':'')+e.value+' '+u)}
+r.push('',...Array.from($('output').querySelectorAll('.result small,.hero,.accent,.key,.report h3,.line,.note')).map(e=>e.innerText.replace(/\n/g,'  ')),'',C[12]);
+const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([r.join('\n')],{type:'text/plain;charset=utf-8'}));link.download=C[0].replace(' ','-')+'-estimate.txt';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),4000);$('save').textContent='Estimate exported';setTimeout(()=>{if($('save'))$('save').innerHTML=save+'Save estimate'},2000)
+}
+$('inputs').addEventListener('input',update);
+$('inputs').addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)return;
+if(b.id==='reset'){init();return}
+if(K===1){rooms=rooms.map((_,i)=>[$('x'+i).value,$('y'+i).value]);if(b.id==='add'&&rooms.length<10)rooms.push([10,10]);else if(b.hasAttribute('data-remove')&&rooms.length>1)rooms.splice(+b.dataset.remove,1);refreshRooms();update()}});
+$('logo').innerHTML=icon(logos[K]);$('help').onclick=()=>$('dialog').showModal();$('done').onclick=()=>$('dialog').close();
+init();</script></body></html>
