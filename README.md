@@ -19,3 +19,11 @@ Run `node test.cjs` from the repository root. The test reads the calculator code
 ## Deploy
 
 Publish each directory separately as the static root of its own site. No account credentials or environment variables are required by the pages. The links above are hosted separately. Changes on GitHub require a new deployment to update them.
+
+## Guides (articles)
+
+Articles arrive through the site-hub inbox and are stored as Markdown in `content/<site>/src/content/blog/en/YYYY-MM-DD-slug.md`, images in `content/<site>/public/images/`. `node tools/build.mjs` turns every article whose `pubDate` has passed into `<site>/guides/<slug>/` and refreshes the guide list, sitemap.xml, robots.txt, rss.xml and 404.html. The `publish-guides` workflow runs it at 09:02 and 18:02 KST and whenever `content/` changes. Do not edit the generated files by hand.
+
+Required frontmatter: `title`, `description`, `pubDate`. Optional: `heroImage` (`/images/slug-1.jpg`), `heroAlt`, `updatedDate`. HTML inside articles is shown as text.
+
+Live sites: https://yard-ledger.pages.dev, https://plank-plan.pages.dev, https://margin-bench-3qx.pages.dev

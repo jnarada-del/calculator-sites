@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://margin-bench-3qx.pages.dev/sitemap.xml

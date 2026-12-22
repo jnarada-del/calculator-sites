@@ -1,0 +1,31 @@
+name: publish-guides
+on:
+  schedule:
+    - cron: '2 0 * * *'   # 09:02 KST
+    - cron: '2 9 * * *'   # 18:02 KST
+  push:
+    branches: [main]
+    paths: ['content/**', 'tools/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish-guides
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+      - run: node tools/build.mjs
+      - name: commit generated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add yard-ledger plank-plan margin-bench
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish guides"
+          git pull --rebase origin main
+          git push origin HEAD:main

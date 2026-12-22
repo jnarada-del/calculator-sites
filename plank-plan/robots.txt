@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plank-plan.pages.dev/sitemap.xml

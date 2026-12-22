@@ -1,0 +1,7 @@
+{
+  "name": "calculator-sites",
+  "private": true,
+  "type": "commonjs",
+  "scripts": { "build": "node tools/build.mjs", "test": "node test.cjs" },
+  "dependencies": { "marked": "^15.0.0" }
+}
